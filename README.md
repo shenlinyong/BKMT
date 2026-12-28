@@ -105,6 +105,10 @@ pip install pytest
 pytest
 ```
 
+## Figures of the paper
+
+The folder `figures/` holds the code that draws Figures 1–6, Supplementary Figure S1 and the table-of-contents graphic of the paper for which BKMT was developed. See `figures/README.md`.
+
 ## License
 
 MIT
