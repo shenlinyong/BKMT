@@ -2,7 +2,7 @@
 
 Code that draws Figures 1–6, Supplementary Figure S1 and the table-of-contents graphic of
 
-> Shen L, Zhou Y, Zhang F, Fan S, Zhang M, Guo J, Wei Z. Lymphocyte count, not heterophil count, carries the heritable signal of the heterophil-to-lymphocyte ratio in chickens.
+> Shen L, Zhou Y, Zhang F, Fan S, Zhang M, Guo J, Wei Z. Lymphocyte count is a more heritable and more predictable target than the heterophil-to-lymphocyte ratio for genomic selection in chickens.
 
 | Command | Output |
 |---|---|
